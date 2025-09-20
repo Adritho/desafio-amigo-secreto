@@ -14,6 +14,7 @@ La aplicación permite a los usuarios:
 -   **Validar entradas:** El sistema evita que se agreguen nombres vacíos o duplicados a la lista.
 -   **Realizar el sorteo:** Con un solo clic, se realiza un sorteo aleatorio y justo para asignar a quién le regala cada participante.
 -   **Hacer que el juego "sea divertido" / tenga sentido:** Un juego de amigo secreto de 0 ni de 1 ni de 2 tiene mucho sentido, el mínimo para este juego ha sido fijado en 4.
+-   **La Idea es generar un listado aleartorio de amigos secreto** Para que funcionara el sorteo una persona fuera del sorteo debiese ver los números.
 -   **Reiniciar el juego:** Limpiar la lista y los resultados para comenzar un nuevo sorteo.
 
 ---
